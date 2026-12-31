@@ -4,7 +4,7 @@
 <p align="center"><b>Real native popups, glass cards, action sheets, and context menus, rendered by UIKit and Android Views inside a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-popup/main/assets/hero.png" alt="Native glass card popup with Confirm and Cancel buttons" width="720" /></p>
-<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
 
 HTML imitations of native dialogs never feel quite right, and real native dialogs can't be placed or styled from your web layout. **Native Popup renders genuine native UI** (UIKit blur and buttons on iOS, Android Views on Android) and streams it into a canvas, with taps hit-tested on the native buttons.
 
