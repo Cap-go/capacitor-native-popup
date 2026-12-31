@@ -21,8 +21,8 @@ HTML imitations of native dialogs never feel quite right, and real native dialog
 ## Try it in 30 seconds
 
 ```bash
-npm install @capgo/capacitor-native-popup @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-popup
+bunx cap sync
 ```
 
 ```ts
@@ -63,9 +63,11 @@ Genuine native **iOS UIKit** and **Android View** popups, glass cards, popovers,
 ## Install
 
 ```bash
-npm install @capgo/capacitor-native-popup @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-popup
+bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure, no Podfile edits.
 
 ## Usage
 

@@ -2,6 +2,7 @@ package app.capgo.nativepopup
 
 import app.capgo.nativesurface.core.NativeSurfaceManager
 import app.capgo.nativesurface.core.NativeSurfaceRegistry
+import app.capgo.nativesurface.plugin.CapacitorNativeSurfacePlugin
 import com.getcapacitor.JSObject
 import com.getcapacitor.Plugin
 import com.getcapacitor.PluginCall
@@ -16,6 +17,8 @@ class NativePopupPlugin : Plugin() {
 
     override fun load() {
         super.load()
+        // Apps never install Native Surface: register its bridge when the app does not list it.
+        CapacitorNativeSurfacePlugin.ensureRegistered(bridge)
         context?.applicationContext?.let { NativeSurfaceManager.setApplicationContext(it) }
         NativePopupStore.setActionCallback { surfaceId, actionId, title ->
             val payload = JSObject().apply {
