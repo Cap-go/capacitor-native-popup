@@ -1,5 +1,44 @@
 # @capgo/capacitor-native-popup
 
+<!-- native-surface-hero -->
+<p align="center"><b>Real native popups, glass cards, action sheets, and context menus, rendered by UIKit and Android Views inside a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-popup/main/assets/hero.png" alt="Native glass card popup with Confirm and Cancel buttons" width="720" /></p>
+<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+
+HTML imitations of native dialogs never feel quite right, and real native dialogs can't be placed or styled from your web layout. **Native Popup renders genuine native UI** (UIKit blur and buttons on iOS, Android Views on Android) and streams it into a canvas, with taps hit-tested on the native buttons.
+
+## Why it's special
+
+- **It is just a `<canvas>`.** Rounded corners, `z-index`, CSS transforms, scrolling, and HTML modals on top all work, because the native frames land in a normal DOM element. No native view floating over your WebView, no transparent-WebView hacks.
+- **Real transparency.** Frames carry an alpha channel, so content floats over your own HTML, gradients, and photos.
+- **Touch goes back to native.** Drag, tap, and pinch on the canvas are sent to the native renderer in real time.
+- **Runs in the browser too.** The same API has a WebGL / Canvas2D preview, so you can build and test the UI on desktop before opening Xcode or Android Studio.
+- **Five presets:** `glass-card`, `popover`, `action-sheet`, `context-menu`, `alert`.
+- **Live updates.** Change title, message, badge, actions, and theme without recreating it.
+- **Mode B option.** Mount the same popup as a real same-layer native view when you need it.
+
+## Try it in 30 seconds
+
+```bash
+npm install @capgo/capacitor-native-popup @capgo/capacitor-native-surface
+npx cap sync
+```
+
+```ts
+import { defineNativePopupElement } from '@capgo/capacitor-native-popup';
+defineNativePopupElement();
+```
+
+```html
+<native-popup-canvas popup-style="glass-card" popup-title="Hello from UIKit" alpha></native-popup-canvas>
+```
+
+[Documentation](https://capgo.app/docs/plugins/native-popup/) · [All Native Surface libraries](https://capgo.app/libraries/) · [Demo app with every library](https://github.com/Cap-go/capacitor-native-surface/tree/main/example-app)
+
+<p align="center"><sub>Part of the <b>Native Surface</b> family: <a href="https://github.com/Cap-go/capacitor-native-surface">surface</a> · <a href="https://github.com/Cap-go/capacitor-native-shader">shader</a> · <a href="https://github.com/Cap-go/capacitor-native-3d">3d</a> · <a href="https://github.com/Cap-go/capacitor-native-charts">charts</a> · <a href="https://github.com/Cap-go/capacitor-native-popup">popup</a> · <a href="https://github.com/Cap-go/capacitor-native-lottie">lottie</a> · <a href="https://capgo.app/libraries/">all libraries</a></sub></p>
+<!-- /native-surface-hero -->
+
 <a href="https://capgo.app/?ref=plugin_native_popup"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-popup" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
