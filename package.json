@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-native-popup",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Capacitor 9 plugin for native popups, glass cards, popovers, context menus, and action sheets rendered directly inside a DOM canvas with stacked alpha transparency or same-layer hosting.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
